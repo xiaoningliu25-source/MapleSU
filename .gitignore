@@ -193,3 +193,5 @@ keybox.xml
 !image-core/src/test/resources/zstd-compressed/*.zst
 
 !image-core/src/test/resources/ramdisk-codecs/*.xz
+.prisma-composer/
+.alchemy/
